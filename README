@@ -1,4 +1,4 @@
-# Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study
+# fNIRS during the Luria neuropsychological battery in older adults (Alzola et al. 2026)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -52,3 +52,9 @@ This repository contains the data and analytical resources from a pilot study in
 - no associated paper identified.
 - no licence stated by the source.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/osf_2k9mt/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.

@@ -1,0 +1,4 @@
+{
+ "coord_description": "Optode positions as stored in the source SNIRF files, not transformed. The source files were written by MNE-Python with the tag MNE_coordFrame=4 (MNE head frame: RAS, origin midway between LPA and RPA, x through RPA, y through the nasion; the nasion, LPA and RPA are stored among the probe landmarks), in metres. The files do not state whether the positions were digitised or taken from a template.",
+ "coord_system": "Other"
+}

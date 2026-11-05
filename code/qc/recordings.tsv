@@ -1,0 +1,6 @@
+file	subject	n_channels	layout_sig	sci_median	cardiac_frac_median	pct_channels_flat_gt50	pct_channels_nan_gt50	pct_channels_saturated_gt5	log10_median_sd	z_sci_median	z_cardiac_frac_median	z_log10_median_sd
+sub-P01/nirs/sub-P01_task-luriadna2_nirs.snirf	P01	78	41a1de3e48e6	0.979016	0.187074	0.0	0.0	0.0	-1.5558	-0.27	1.54	0.97
+sub-P02/nirs/sub-P02_task-luriadna2_nirs.snirf	P02	78	41a1de3e48e6	0.992361	0.137485	0.0	0.0	0.0	-1.7946	0.0	0.37	-0.62
+sub-P03/nirs/sub-P03_task-luriadna2_nirs.snirf	P03	78	41a1de3e48e6	0.944225	0.0467528	0.0	0.0	0.0	-1.77651	-0.96	-1.77	-0.5
+sub-P04/nirs/sub-P04_task-luriadna2_nirs.snirf	P04	78	41a1de3e48e6	0.997475	0.121861	0.0	0.0	0.0	-1.68049	0.1	0.0	0.14
+sub-P05/nirs/sub-P05_task-luriadna2_nirs.snirf	P05	78	41a1de3e48e6	0.994428	0.0932948	0.0	0.0	0.0	-1.70204	0.04	-0.67	0.0

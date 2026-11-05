@@ -1,5 +1,5 @@
 {
-  "Name": "Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study",
+  "Name": "fNIRS during the Luria neuropsychological battery in older adults (Alzola et al. 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "unknown",

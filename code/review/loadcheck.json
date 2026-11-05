@@ -1,0 +1,142 @@
+{
+ "id": "osf_2k9mt",
+ "n_files": 5,
+ "checked": 5,
+ "files": [
+  {
+   "file": "sub-P01/nirs/sub-P01_task-luriadna2_nirs.snirf",
+   "warnings": [],
+   "n_ch": 78,
+   "types": {
+    "fnirs_cw_amplitude": 78
+   },
+   "n_fnirs": 78,
+   "sfreq": 3.9062500000000004,
+   "n_times": 11114,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 324,
+   "annotations": 324,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3171165883541107
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-P02/nirs/sub-P02_task-luriadna2_nirs.snirf",
+   "warnings": [],
+   "n_ch": 78,
+   "types": {
+    "fnirs_cw_amplitude": 78
+   },
+   "n_fnirs": 78,
+   "sfreq": 3.9062500000000004,
+   "n_times": 13806,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 523,
+   "annotations": 523,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2590409368276596
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-P03/nirs/sub-P03_task-luriadna2_nirs.snirf",
+   "warnings": [],
+   "n_ch": 78,
+   "types": {
+    "fnirs_cw_amplitude": 78
+   },
+   "n_fnirs": 78,
+   "sfreq": 3.9062500000000004,
+   "n_times": 13237,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 438,
+   "annotations": 438,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3191450387239456
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-P04/nirs/sub-P04_task-luriadna2_nirs.snirf",
+   "warnings": [],
+   "n_ch": 78,
+   "types": {
+    "fnirs_cw_amplitude": 78
+   },
+   "n_fnirs": 78,
+   "sfreq": 3.9062500000000004,
+   "n_times": 13322,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 523,
+   "annotations": 523,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.35984307527542114
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-P05/nirs/sub-P05_task-luriadna2_nirs.snirf",
+   "warnings": [],
+   "n_ch": 78,
+   "types": {
+    "fnirs_cw_amplitude": 78
+   },
+   "n_fnirs": 78,
+   "sfreq": 3.9062500000000004,
+   "n_times": 13208,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 521,
+   "annotations": 521,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.29402005672454834
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 390
+ },
+ "sfreqs": [
+  3.9062500000000004
+ ],
+ "annotations_total": 2329,
+ "verdict": "LOAD_OK",
+ "seconds": 4.4
+}

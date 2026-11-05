@@ -1,0 +1,18 @@
+{
+ "id": "osf_2k9mt",
+ "cid": "osf:2k9mt",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "4.6",
+ "participants": "5",
+ "format": "snirf",
+ "device": "unknown",
+ "licence": "unknown",
+ "size_gb": "0.02",
+ "n_files": "4",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/2k9mt",
+ "title": "Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study"
+}
