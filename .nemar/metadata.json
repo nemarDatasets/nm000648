@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS during the Luria neuropsychological battery in older adults (Alzola et al. 2026)",
+  "description": "Pilot fNIRS dataset from five community-dwelling older adults recorded during administration of the Luria neuropsychological battery. The study evaluated the feasibility of functional near-infrared spectroscopy during neuropsychological testing. Data are raw continuous-wave intensity recordings at 760 and 850 nm, converted to BIDS-NIRS (SNIRF) with task events.",
+  "methods_description": "Continuous-wave fNIRS (760 and 850 nm) was recorded in 5 older adults during the Luria neuropsychological battery. Source SNIRF files were converted to BIDS without filtering or resampling, and event markers were retained as events.tsv files.",
+  "license": "unknown",
+  "dataset_type": "raw",
   "authors": {
     "Alzola, Patricia": {
       "orcid": "0000-0002-8617-9691"
@@ -10,6 +15,30 @@
       "orcid": "0000-0002-7841-1307"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Neuropsychological Tests",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009483"
+    },
+    {
+      "term": "Luria battery"
+    },
+    {
+      "term": "older adults"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/2k9mt",
@@ -27,45 +56,26 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study",
-  "license": "unknown",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "42.83 MB (6 files)"
+    "63.09 MB (10 files)"
   ],
   "formats": [
+    ".docx",
+    ".ipynb",
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from a pilot study of five community-dwelling older adults. The study evaluated the feasibility of using fNIRS during administration of the Luria Neuropsychological Battery for older adults. The dataset is converted to BIDS-NIRS (SNIRF format) and contains continuous-wave intensity data at 760 and 850 nm, with stimulus and event markers.",
-  "methods_description": "Continuous-wave fNIRS recorded at two wavelengths (760 and 850 nm) while participants performed the Luria neuropsychological battery task. Data are stored as raw CW intensity in SNIRF files with 3D optode positions in the MNE head coordinate frame. Conversion to BIDS did not filter, resample, crop or rescale any signal.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
-      "term": "Luria neuropsychological battery"
-    },
-    {
-      "term": "older adults"
-    },
-    {
-      "term": "Neuropsychological Tests",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009483"
-    },
-    {
-      "term": "pilot study"
-    }
-  ],
-  "source_hash": "43bb82094632b6b54717a0d15a60cf49fee38f444b6e8a6c0ef0909aa3dbb867"
+  "source_hash": "5c71ec5318f9d5a1dafbdf0d648cc13aae87b16ee94be1bf9de50cb9e112d690"
 }
