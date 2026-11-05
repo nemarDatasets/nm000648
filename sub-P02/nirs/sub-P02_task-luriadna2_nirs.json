@@ -1,0 +1,9 @@
+{
+  "TaskName": "luriadna2",
+  "SamplingFrequency": 3.90625,
+  "NIRSChannelCount": 78,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 3534.34,
+  "RecordingType": "continuous"
+}

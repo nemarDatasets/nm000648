@@ -1,0 +1,54 @@
+# Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+This repository contains the data and analytical resources from a pilot study involving community-dwelling older adults (N = 5). The primary goal of this research was to evaluate the feasibility of using functional near-infrared spectroscopy (fNIRS) during the application of the Luria [...]
+
+## Source
+
+- Repository: osf (osf:2k9mt)
+- Dataset DOI: https://doi.org/10.17605/osf.io/2k9mt
+- URL: https://osf.io/2k9mt
+- Creators (repository metadata): Alzola, Patricia; Díez, Emiliano; Contador, Israel
+- Publication year: 2026
+- Licence stated by the source: unknown (no licence stated; private copy, not for redistribution)
+
+## Contents of this copy
+
+- Recordings converted: 5 of 5 selected (snirf files in the release); subjects: 5; total duration: 4.6 h.
+- fNIRS recording files found by the census, by format: {'snirf': 5}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'ipynb': 2, 'docx': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): luriadna2.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): raw CW intensity (SNIRF dataType 1).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 390}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 5 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 5 of 5 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]). Coordinate frame: Optode positions as stored in the source SNIRF files, not transformed. The source files were written by MNE-Python with the tag MNE_coordFrame=4 (MNE head frame: RAS, origin midway between LPA and RPA, x through RPA, y through the nasion; the nasion, LPA and RPA are stored among the probe landmarks), in metres. The files do not state whether the positions were digitised or taken from a template.
+- Census position class: (b) 3D positions, subject/unstated frame.
+
+## Events
+
+- 2329 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Condition labels found by the census: 01_01|start_play; 01_04|start_play; 08_INST2|start_play; 08_INST|start_play; 08_TASK|start; 08_TIEMPO|stop_waiting; 09_START_TRAINING|start_play; 09_START|start; 01_04|start_recording; 09_TIME|stop_waiting; 10_INST2|start_play; 10_START_TRAINING|start_play.
+
+## Known gaps
+
+- no associated paper identified.
+- no licence stated by the source.
+

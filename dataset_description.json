@@ -1,0 +1,30 @@
+{
+  "Name": "Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "unknown",
+  "Authors": [
+    "Alzola, Patricia",
+    "Díez, Emiliano",
+    "Contador, Israel"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17605/osf.io/2k9mt",
+    "https://osf.io/2k9mt"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "4efc8a880f",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17605/osf.io/2k9mt",
+      "URL": "https://osf.io/2k9mt"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+}

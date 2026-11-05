@@ -1,0 +1,12 @@
+{
+  "id": "osf_2k9mt",
+  "cid": "osf:2k9mt",
+  "format": "snirf",
+  "n_selected": 5,
+  "n_ok": 5,
+  "n_fail": 0,
+  "subjects": 5,
+  "hours": 4.6,
+  "rt_all": true,
+  "converter_commit": "4efc8a880f"
+}
