@@ -1,0 +1,920 @@
+# Plain text of the repository record: Alzola, Patricia (first author) (2026). Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study. https://doi.org/10.17605/osf.io/2k9mt
+# Source of this copy: https://api.datacite.org/dois/10.17605%2Fosf.io%2F2k9mt (version n/a), retrieved 2026-11-08T15:41:37Z; source sha256 afbba10c1f14614f66aa4316c9703982067ca88a88e0ebe886988838309c3341.
+# Licence of this copy: CC0 (https://creativecommons.org/publicdomain/zero/1.0/); redistribution allowed.
+# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+
+## record
+
+Title: Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study
+
+Creators: Alzola, Patricia; Díez, Emiliano; Contador, Israel
+
+Publisher: OSF; publication year 2026; DOI 10.17605/osf.io/2k9mt; version None
+
+## record > description (Abstract)
+
+This repository contains the data and analytical resources from a pilot study involving community-dwelling older adults (N = 5).
+
+The primary goal of this research was to evaluate the feasibility of using functional near-infrared spectroscopy (fNIRS) during the application of the Luria Neuropsychological Diagnosis for Adults 2 (DNA-2) battery.
+
+Repository Contents:
+
+1) Data: Raw fNIRS files in .snirf format for the 5 subjects included in the pilot study.
+
+2) Code: A Jupyter Notebook (.ipynb) documenting the complete preprocessing pipeline, including artifact removal (e.g., motion correction), band-pass filtering, and hemodynamic response function (HRF) conversion.
+
+## attached document Analysis_Plan_fNIRS_LuriaDNA2 english.docx > Analysis_Plan_fNIRS_LuriaDNA2 english.docx
+
+Subscribe to DeepL Pro to edit this document.Visit www.DeepL.com/pro for more information.
+
+fNIRS ANALYSIS PLAN
+
+Luria DNA-2 Battery
+
+Neural Correlates of the Luria Neuropsychological Battery for Older Adults:
+
+fNIRS Protocol
+
+Ideas for Analysis
+
+March 2026
+
+1. Introduction and Objectives of the Analysis Plan4
+
+1.1 Study Objectives4
+
+1.2 The 25 Tasks of the DNA-24
+
+2. Preprocessing of the fNIRS signal6
+
+2.1 Assessment of optical coupling quality6
+
+2.2 Correction of motion artifacts6
+
+2.3 Conversion to Hemoglobin Concentration Changes6
+
+2.4 Bandpass Filtering6
+
+2.5 Baseline correction7
+
+3. Event Structure and Definition of Analysis Epochs8
+
+3.1 Task-block level (recommended as the primary analysis)8
+
+3.2 Individual-item level (exploratory analysis)8
+
+3.3 Baseline Rest8
+
+4. Activation Analysis: General Linear Model (GLM)9
+
+4.1 Construction of the design matrix9
+
+4.2 First-level contrasts (within-subject)9
+
+4.2.1 Main domain contrasts9
+
+4.2.2 Cross-domain contrasts9
+
+4.2.3 Specific contrasts of theoretical interest by cognitive process10
+
+4.3 Summary Table of Expected ROIs by Task11
+
+4.4 Second-level (group) analysis11
+
+5. Analysis of brain–behavior associations13
+
+5.1 Univariate β correlations with scores13
+
+5.2 Multiple regression model (performance prediction)13
+
+5.3 Intra-domain activation profiles: differences between tasks13
+
+5.4 Analysis of associations with clinical subscores14
+
+6. Functional connectivity analysis15
+
+6.1 Resting-state functional connectivity (resting-state FC)15
+
+6.1.1 Static connectivity (Pearson correlation between ROIs)15
+
+6.1.2 Graph metrics15
+
+6.1.3 Resting-state FC ~ cognitive performance15
+
+6.2 Functional connectivity during the task (task-state FC)16
+
+6.2.1 Static connectivity by domain16
+
+6.2.2 Dynamic connectivity for long continuous tasks16
+
+6.2.3 Connectivity effectiveness: fronto-temporal for language16
+
+7. Additional exploratory analyses17
+
+7.1 Hemispheric asymmetry17
+
+7.2 Effects of Order and Cognitive Fatigue17
+
+7.3 Moderation by clinical and cognitive reserve variables17
+
+7.4 Analysis of Qualitative Errors as Variables of Interest17
+
+7.5 Latent factor model analysis (PLS/ICA)18
+
+8. Methodological Considerations19
+
+8.1 Handling Missing Data and Defective Channels19
+
+8.2 Variability in the duration of task blocks19
+
+8.3 HRF parameters for ecological tasks19
+
+8.4 Systemic Physiological Signals19
+
+8.5 Correction for Multiple Comparisons19
+
+8.6 Pre-registration and reproducibility20
+
+9. Timeline and Priority of Analysis21
+
+Phase 1 – Confirmatory analyses (Objectives 1 and 2)21
+
+Phase 2 – Specific comparisons of interest21
+
+Phase 3 – Exploratory analyses21
+
+10. Synthesis and Link to the Study Objectives22
+
+1. Introduction and Objectives of the Analysis Plan
+
+This document outlines the detailed plan for the analyses to be conducted on the complete dataset from the study “Neural Correlates of the Luria Neuropsychological Battery for Older Adults: fNIRS Protocol and Pilot Study.” The study records cortical hemodynamic activity using a 39-channel fNIRS system (NIRScout system; 16 LED sources, 16 photodiode detectors; 3.91 Hz; source-detector distance 3 cm) while cognitively healthy older adults (target n = 77; ≥ 55 years) complete the Luria Neuropsychological Diagnostic Battery for Adults 2 (DNA-2).
+
+The DNA-2 assesses 25 tasks grouped into four cognitive domains: Memory (124 points, 8 tasks), Language (18 points, 3 tasks), Visuospatial (21 points, 4 tasks), and Executive Functions (101 points, 10 tasks), with a maximum total score of 264. The tasks are presented in a fixed order with 20–30-second rest periods between tasks. Prior to the battery, a 4-minute baseline rest period is recorded, alternating between 30-second blocks of eyes open (EO) and eyes closed (EC). The fNIRS signal and event markers are synchronized using Lab Streaming Layer (LSL), with data organized in BIDS format for fNIRS.
+
+The six predefined ROIs, covering bilateral regions, are: Frontopolar Area (FPA), Dorsolateral Prefrontal Cortex (DLPFC), Supplementary Motor Area (SMA), Broca’s Area, Temporopolar Area (TPA), and Somatosensory Association Cortex (SAC).
+
+1.1 Study Objectives
+
+Objective 1. To examine the relationship between performance on the DNA-2 (domain-specific and total scores) and the intensity of cortical hemodynamic responses.
+
+Objective 2. Identify domain-specific activation patterns across the six ROIs (FPA, DLPFC, SMA, Broca’s area, TPA, SAC).
+
+Objective 3. To explore the relationship between resting-state functional connectivity and overall and domain-specific cognitive performance.
+
+1.2 The 25 Tasks of the DNA-2
+
+The following table presents each task, its domain, and a brief description to facilitate the planning of contrasts:
+
+No.
+
+Task (abbrev.)
+
+Domain
+
+Points
+
+Description
+
+1
+
+Ori
+
+Memory
+
+10
+
+Temporal and Spatial Orientation (10 items)
+
+2
+
+Hri
+
+Memory
+
+12
+
+History – Immediate recall (free recall + with cues)
+
+3
+
+Lri
+
+Memory
+
+27
+
+Word List – Immediate Recall (3 trials × 9 words)
+
+4
+
+Dri
+
+Memory
+
+12
+
+Drawings – Immediate Recall (3 sheets, 6 figures)
+
+5
+
+Obj
+
+Visuospatial
+
+6
+
+Overlapping Objects (Visual Naming, 6 items)
+
+6
+
+Pat
+
+Visuospatial
+
+6
+
+Pattern recognition (6 items)
+
+7
+
+Cub
+
+Visuospatial
+
+6
+
+Stacked Cubes (counting, 3 pictures × 2 questions)
+
+8
+
+Bird
+
+Exercise
+
+16
+
+Attention and Speed – Cancellation, 1 min
+
+9
+
+Fle
+
+Exercise
+
+15
+
+Mental flexibility (Trail Making-type, 15 items)
+
+10
+
+Pro
+
+Exercise
+
+5
+
+Motor planning – fist-edge-palm sequence (5)
+
+11
+
+Goal
+
+Exercise
+
+8
+
+Reverse tapping (8 items, inhibited response)
+
+12
+
+With
+
+Exercise
+
+6
+
+Count backward in threes from 30
+
+13
+
+Hrd
+
+Memory
+
+12
+
+History – Delayed Recall (free + with cues)
+
+14
+
+Lrd
+
+Memory
+
+27
+
+Word List – Delayed Recall (free + recognition of 18 items)
+
+15
+
+Drd
+
+Memory
+
+18
+
+Drawings – Delayed Recall (free + recognition)
+
+16
+
+Fro
+
+Visuospatial
+
+3
+
+Rotated Figures (3 mental rotation items)
+
+17
+
+Inf
+
+Memory
+
+6
+
+General information / semantic knowledge (6 items)
+
+18
+
+Rep
+
+Language
+
+6
+
+Repetition of words and phrases (6 items)
+
+19
+
+Com
+
+Language
+
+6
+
+Listening Comprehension of Instructions (6 items)
+
+20
+
+Den
+
+Language
+
+6
+
+Naming by visual comparison (6 objects)
+
+21
+
+Cnr
+
+Exercise
+
+10
+
+Conceptualization and reasoning (similarities + proverbs, 7 items)
+
+22
+
+Flu
+
+Exercise
+
+16
+
+Verbal fluency – phonological (FF, letter M) + semantic (FS, supermarket)
+
+23
+
+Fra
+
+Exercise
+
+5
+
+Incomplete sentences – semantic inhibition (5 items)
+
+24
+
+Nin
+
+Exercise
+
+6
+
+Reversed numbers – working memory (6 items)
+
+25
+
+Pal
+
+Exercise
+
+14
+
+Words without 'A' – verbal inhibitory control (14 items)
+
+2. fNIRS Signal Preprocessing
+
+Preprocessing will be implemented in Python using MNE and MNE-NIRS, following current best practice guidelines (Pinti et al., 2019; Schroeder et al., 2023; Yücel et al., 2021). The entire pipeline must be run identically for all participants, with fixed parameters documented in a versioned script.
+
+2.1 Assessment of Optical Coupling Quality
+
+Scalp Coupling Index (SCI). The SCI will be calculated using a 0.8 Hz high-pass filter (0.1 Hz transition bandwidth) to identify the cardiac signal. Channels with an SCI < 0.5 will be labeled as poor quality.
+
+Participant exclusion criterion. If more than 50% of a participant’s channels have an SCI < 0.5, that participant’s complete data will be manually reviewed before deciding on exclusion or partial inclusion (by ROI). Individual poor-quality channels will be excluded from analyses of the corresponding ROI. This decision must be documented for each subject.
+
+Rationale. A low SCI indicates poor contact between the optode and the scalp, resulting in a weak physiological signal and increased artifact contamination. This step is critical given the ecological context of neuropsychological assessment, where the participant’s facial movements (expressions) and speech can compromise coupling.
+
+2.2 Motion Artifact Correction
+
+TDDR (Temporal Derivative Distribution Repair). TDDR will be applied to the optical density domain to identify and correct transient movement spikes. This algorithm is robust for signals with multiple types of simultaneous artifacts and does not require manual thresholding.
+
+Rationale. The administration of the DNA-2 involves verbal responses, writing (tasks 4, 9, 15), and tapping (tasks 10, 11, 25), which generate unavoidable motion artifacts. A robust and automatic correction step is essential for the reproducibility of the analysis across the entire dataset.
+
+2.3 Conversion to Changes in Hemoglobin Concentration
+
+Modified Beer-Lambert Law. Optical density signals will be converted to changes in the concentration of oxyhemoglobin (HbO) and deoxyhemoglobin (HbR) using a differential path length factor (DPF) = 6. This value is standard for older adults and the frontal cortex with a source-detector distance of 3 cm.
+
+Rationale. The separate conversion of HbO and HbR provides two complementary signals. HbO has a higher SNR but is more sensitive to systemic physiological artifacts (e.g., blood pressure, respiration); HbR is more specific to local neural activation but has a lower amplitude. Analyzing both signals allows for a more robust interpretation and the detection of nonspecific patterns.
+
+2.4 Bandpass Filtering
+
+Zero-phase bandpass filter (0.02–0.3 Hz). A zero-phase FIR filter will be applied to retain the physiologically relevant frequencies of the hemodynamic response— —while attenuating both slow drifts (< 0.02 Hz, e.g., baseline drift) and high-frequency noise (> 0.3 Hz, e.g., residual cardiac and electronic noise).
+
+Rationale. The typical hemodynamic response in fNIRS peaks between 5 and 10 s after the onset of the stimulus, with frequency components ranging from 0.01 to 0.1 Hz. The lower limit of 0.02 Hz removes session drifts without distorting the HRF; the upper limit of 0.3 Hz removes the cardiac pulse (typically 0.8–1.2 Hz in older adults at rest) preserved by TDDR.
+
+2.5 Baseline Correction
+
+Subtraction of the inter-task rest period. For GLM-based analysis (Section 4), the baseline is explicitly modeled in the design matrix. Additionally, for visualizations and exploratory analyses, classical baseline correction will be applied (subtraction of the mean of the pre-stimulus period from -5 to 0 seconds relative to the start of each task block).
+
+Inter-task rest as a reference baseline. Each task is preceded by a 20–30-second inter-task rest period (start_item_resting / stop_item_resting markers), which serves as a baseline specific to the corresponding task. This design is advantageous for controlling the effect of the ordinal position of the tasks and the baseline drift throughout the session.
+
+We need to explore how to effectively integrate these baselines into the designs
+
+3. Event Structure and Definition of Analysis Epochs
+
+The event file (BIDS _events.tsv) contains start and end markers for each individual item within each task (start_play, start_recording, stop_recording). For activation analysis, epochs will be defined at two levels of granularity.
+
+3.1 Task-block level (recommended as the primary analysis)
+
+The primary unit of analysis will be the entire block of each task or the time window designated for each task as the window of interest (as this corresponds to the time when a correlation between cognitive activity and hemodynamic response is most likely), from the first item to the last stop_recording. This level is appropriate because: (a) most tasks have very short-duration items (< 5 s response time) that do not allow for the resolution of an individual HRF; (b) the neurological condition of interest is sustained activation throughout the cognitive domain as a whole; (c) it maximizes the SNR of the averaged signal.
+
+Definition of onset and duration by task. The onset will be defined as the timestamp of the first `start_play` for instructions or the first `start_play` for the first test item (excluding training examples). The duration will be calculated as the time elapsed from that onset until the `stop_recording` of the last test item in the task.
+
+Special consideration for open-ended tasks. Timed tasks (Ave: 1 min; Flu-FF and Flu-FS: 1 min each; Fle: up to 4 min) have fixed durations defined by the experiment. For these tasks, the `stop_waiting` timestamp will be used as the block offset.
+
+3.2 Individual item level (exploratory analysis)
+
+For tasks with sufficiently spaced items (response duration ≥ 3 s), individual epochs will be extracted from -2 to +15 s around the onset of `start_recording`. The tasks selected for item-level analysis are: Hri (free recall ~23 s), Hrd (~24 s), Lri (rehearsal ~20 s), Lrd (free recall ~23 s), Flu-FF (~61 s), Flu-FS (~62 s), Fle (~23 s continuous), Ave (~29 s continuous).
+
+3.3 Baseline Resting State
+
+Initial resting state. The first 4 minutes of recording contain 8 alternating blocks of 30 s OA and OC. This period will be used for resting-state functional connectivity analyses (Section 6).
+
+Inter-task rest periods. The inter-task rest periods (20–30 s) between consecutive tasks will serve as: (a) an explicit reference baseline in the GLM; (b) estimates of inter-task functional connectivity to compare with connectivity during activation.
+
+4. Activation Analysis: General Linear Model (GLM)
+
+4.1 Construction of the Design Matrix
+
+Hemodynamic response function (HRF). The canonical double-gamma HRF adapted for fNIRS will be used with the following parameters: for HbO, τ = 0.1, σ = 3.0; for HbR, τ = 1.8, σ = 3.0 (Schroeder et al., 2023). These values have been empirically validated for fNIRS and differ from the standard fMRI parameters (τ = 6 s). As a complementary sensitivity analysis, and in order to avoid imposing a fixed hemodynamic shape, we will also consider a Finite Impulse Response (FIR) model, which allows for a flexible estimation of the temporal response using a series of consecutive time windows following the onset of each condition. This approach will allow us to verify the robustness of the results obtained with the canonical HRF and to explore possible variations in the latency and shape of the hemodynamic response across conditions or groups.
+
+An exploratory analysis of response shapes within the selected time windows will be necessary before choosing one of the strategies as the preferred approach or adapting the design to each specific case.
+
+Regressors of interest. A regressor convolved with the HRF will be included for each experimental condition: (1) Memory domain, (2) Language domain, (3) Visuospatial domain, (4) Executive Functions domain. In more detailed versions of the model, one regressor per task will be included (25 regressors). In the alternative FIR model, each condition will be represented by a set of consecutive temporal regressors, rather than by a single convolutional regressor, with the aim of estimating the temporal evolution of the response without assuming a predefined morphology.
+
+Nuisance regressors. The following will be included: (a) temporal derivatives of the task regressors, to capture small variations in the HRF response time; (b) block-wise low-frequency polynomial trends, to capture residual slow drifts; (c) regressors for inter-task rest periods as an explicit reference condition. In the case of the FIR model, it will not be necessary to include time derivatives of the HRF, since the model’s own temporal parameterization allows for capturing shifts in latency and variations in the shape of the response.
+
+Autocorrelation handling. AR-IRLS (Autoregressive Iteratively Reweighted Least Squares) will be applied to estimate and correct the temporal autocorrelation of the residuals and reduce the weight of epochs with residual artifacts.
+
+Channel-by-channel estimation. The β values will be estimated at the individual channel level. In the HRF-based model, each β will reflect the amplitude of the response associated with each condition. In the FIR model, a set of β values will be obtained for each condition and time window, from which summary measures—such as the mean or the maximum value within a time window of interest—can be derived. The channels within each ROI will be grouped, and the median of the β values within each ROI per participant and condition will be calculated. This median will constitute the first-level statistic to be included in the group analyses.
+
+4.2 First-level (within-subject) contrasts
+
+4.2.1 Primary domain contrasts
+
+These contrasts test whether each cognitive domain produces activation that is significantly greater than the baseline (inter-task rest):
+
+Memory > Rest: [β_Ori + β_Hri + β_Lri + β_Dri + β_Hrd + β_Lrd + β_Drd + β_Inf] / 8 > 0
+
+Language > Rest: [β_Rep + β_Com + β_Den] / 3 > 0
+
+Visuospatial > Rest: [β_Obj + β_Pat + β_Cub + β_Fro] / 4 > 0
+
+Executive > Resting State: [β_Ave + β_Fle + β_Pro + β_Gol + β_Con + β_Cnr + β_Flu + β_Fra + β_Nin + β_Pal] / 10 > 0
+
+Rationale. These contrasts constitute the confirmatory analysis for Objective 2: to identify domain-specific ROI activation patterns. Memory is expected to preferentially activate the DLPFC, FPA, and TPA; Language is expected to activate Broca’s area, the TPA, and the SMA; Visuospatial is expected to activate the SAC; and Executive Functions are expected to activate the DLPFC, FPA, SMA, and Broca’s area.
+
+4.2.2 Contrasts Between Domains
+
+These contrasts test the relative specificity of the domains in relation to one another and are key to identifying the brain-cognitive functional dissociation that gives the battery its differential diagnostic value:
+
+Memory > Executive: Selectively activates episodic memory systems (hippocampus via TPA, FPA)
+
+Executive > Memory: Selectively activates the DLPFC, SMA, and Broca’s area (executive maintenance processing)
+
+Language > Visuospatial: Activates Broca’s area, TPA, and SMA vs. SAC
+
+Visuospatial > Language: Selectively activates bilateral SAC vs. frontal regions
+
+Memory > Language: Distinguishes between episodic retrieval systems and verbal production
+
+Executive > Visuospatial: Activates frontal control regions vs. SAC
+
+Rationale. The DNA-2 has differential diagnostic value because its domains map to distinct neural networks. Establishing that contrasts between domains produce differentiated activation patterns across the 6 ROIs would validate the neurocognitive correspondence of the battery, one of the central objectives of the study.
+
+4.2.3 Specific contrasts of theoretical interest by cognitive process
+
+Beyond the domain level, several task pairs allow for the isolation of specific cognitive processes:
+
+Episodic memory: encoding vs. consolidation vs. retrieval
+
+Hri vs. Hrd (Immediate vs. Delayed Story). This measures the degree of consolidation in semantic verbal episodic memory. Differences in the DLPFC and FPA would reflect greater effort in long-term retrieval.
+
+Lri vs. Lrd (Immediate vs. Delayed Word List). Similar to the previous task but for list memory. Greater activation of the TPA and FPA is expected in delayed recall due to a greater effect of proactive interference.
+
+Dri vs. Drd (Immediate vs. Delayed Drawings). Tests the consolidation of visuospatial episodic memory. Primarily activates the bilateral SAC.
+
+Lri-E1 vs. Lri-E2 vs. Lri-E3 (learning curve). The three successive word list trials allow for the study of the effect of practice on activation: a progressive reduction in frontal activation (DLPFC) with learning is hypothesized, reflecting automation.
+
+Free recall vs. cue-assisted recall
+
+Hri-RL vs. Hri-RC (unprompted vs. prompted, Immediate Recall). Unprompted recall requires greater self-initiation and executive control (DLPFC), whereas prompted recall involves semantic recognition (TPA, Broca’s area).
+
+Lrd-RL vs. Lrd-Recognition (free recall vs. delayed word list recognition). Recognition requires less activation of active search (DLPFC) and more activation of perceptual verification of familiarity (TPA).
+
+Phonological vs. Semantic Fluency
+
+Flu-FF vs. Flu-FS (phonological fluency for the letter M vs. semantic fluency for the category “supermarket”). Phonological fluency (FF) depends more on access to the lexicon via phonological form (Broca, SMA), whereas semantic fluency (FS) depends on access to organized semantic networks (TPA, DLPFC). This contrast is particularly relevant for the differential diagnosis between amnestic impairment (FF better than FS) and executive impairment (FF worse than FS).
+
+Inhibitory control
+
+Go vs. Pro (reverse tapping vs. simple motor programming). Tapping requires inhibiting the prepotent response (giving an equal number of taps), which activates the DLPFC and SMA more pronouncedly than the motor sequence without an inhibitory component.
+
+Pal (Go vs. No-go) (words without A: items with A vs. without A). Items containing the letter A require active inhibition of the response. They can be modeled as separate regressors if response data are available for each item.
+
+Mental Rotation and Visuospatial Analysis
+
+Fro vs. Pat (mental rotation vs. pattern recognition). Fro requires active spatial transformation (posterior, parietal SAC), while Pat requires static pattern identification (more anterior/ventral SAC).
+
+Simple Cubes vs. Complex Cubes (cubes with simple vs. complex structures). Items with more cubes and greater visual overlap should require greater activation of the SAC and DLPFC.
+
+Abstract reasoning
+
+Concrete vs. abstract responses (similarities). The abstract response (“they are furniture” vs. “they have legs”) indicates a higher level of conceptualization, associated with activation of the DLPFC and TPA. If information on the type of response per item is available, it can be modeled as a contrast.
+
+4.3 Summary Table of Expected ROIs by Task
+
+The following table summarizes the task-specific ROI activation hypotheses based on the literature and the protocol’s predictions:
+
+ROI
+
+Location
+
+Expected Domains
+
+Key Tasks
+
+FPA
+
+Bilateral frontopolar area
+
+Memory, Executive Function
+
+Ori, Hri, Hrd, Lri, Lrd, Cnr, Flu
+
+DLPFC
+
+Bilateral dorsolateral prefrontal cortex
+
+Memory, Executive Function
+
+Lri, Lrd, Ave, Fle, Nin, Con, Flu
+
+SMA
+
+Bilateral supplementary motor area
+
+Executive functions, Language
+
+Pro, Fle, Rep, Flu
+
+Broca
+
+Bilateral Broca's area
+
+Language, Executive
+
+Rep, Den, Flu, Fra, Com
+
+TPA
+
+Bilateral temporopolar area
+
+Memory, Language
+
+Hri, Hrd, Inf, Den, Cnr
+
+SAC
+
+Bilateral somatosensory association cortex
+
+Visuospatial
+
+Obj, Pat, Cub, Dri, Drd, Fro
+
+The ROI table shows the expected patterns to guide interpretation; however, the group analysis will examine all ROIs for all tasks, allowing for unexpected findings.
+
+4.4 Second-level (group) analysis
+
+Linear mixed-effects model. The first-level ROI β-values will be entered into a mixed-effects model with: (a) fixed effects: experimental condition (cognitive domain), ROI, chromophore (HbO/HbR), and their interactions; (b) random effects: participant intercept (for repeated within-subject data); (c) nuisance covariates: age, sex, and years of education.
+
+Main model structure. β_ijk ~ Domain_i × ROI_j + Chromophore + Age + Education + (1 | Subject_k). The Domain × ROI interaction terms are central to the analysis: if they are significant, they indicate that different domains differentially activate different regions, which constitutes evidence of the battery’s neural specificity.
+
+Correction for multiple comparisons. The Benjamini-Hochberg False Discovery Rate (FDR) procedure will be applied to the 6 ROIs × 4 domains = 24 comparisons for HbO, and another 24 for HbR. Results will be reported with adjusted p-values (q) and effect sizes (Cohen’s d or η²p).
+
+5. Brain–Behavior Association Analysis
+
+Objective 1 of the study is to examine the relationship between performance on the DNA-2 and the intensity of hemodynamic responses. This analysis is central to the neurobiological construct validity of the battery.
+
+5.1 Univariate β ~ score correlations
+
+For each pair (ROI, domain), the correlation (Pearson or Spearman, depending on the distribution) will be calculated between the mean β value of the domain in that ROI and the participant’s score on the corresponding domain of the DNA-2. This yields a matrix of 6 ROIs × 4 domains × 2 chromophores = 48 correlations (HbO and HbR separated).
+
+Directional hypotheses. Positive correlations are expected between β-HbO and scores (greater activation ↔ better performance) for the DLPFC and FPA in Memory and Executive Function, for Broca’s area in Language, and for the SAC in Visuospatial Function. Negative correlations are expected between β-HbR and scores (greater deoxygenation ↔ better performance).
+
+Rationale. The positive HbO–performance pattern reflects the neurological principle that a robust hemodynamic response in a specialized region indicates efficient processing of that function. However, the opposite pattern (compensatory hyperactivation) may be observed in older adults, which justifies examining associations in both directions.
+
+5.2 Multiple Regression Model (Performance Prediction)
+
+For each cognitive domain, a multiple regression model will be fitted to predict the domain’s normalized score (z-score adjusted for age and education) based on the β-values of the 6 ROIs for that domain, plus covariates:
+
+Domain_Score ~ β_FPA + β_DLPFC + β_SMA + β_Broca + β_TPA + β_SAC + Age + Education + Sex
+
+Diagnostic indicators. The model’s R² reflects how much variance in cognitive performance is explained by hemodynamic activation. The standardized β coefficients indicate which ROI contributes most to predicting performance in each domain.
+
+Correction for multiple comparisons. With 4 domain models × 6 predictor ROIs = 24 tests, FDR will be applied. The models can also be tested using leave-one-out cross-validation to assess generalization.
+
+Rationale. This analysis addresses the fundamental question: Can cortical hemodynamic activity predict the level of cognitive functioning in specific domains? A positive answer would justify the clinical use of fNIRS as a complement to neuropsychological assessment, especially in the preclinical stages of dementia.
+
+5.3 Intra-domain activation profiles: differences between tasks
+
+Within each domain, we will explore differences in the ROI activation profile between tasks within the same domain. For example, within the Memory domain: do the FPA and DLPFC activate equally during the immediate recall of a story (Hri), a word list (Lri), and drawings (Dri)?
+
+This analysis uses the same mixed-effects model as the second-level analysis (Section 4.4), but with the condition being the individual task (rather than the grouped domain), and restricting the analysis to tasks within the same domain. Intra-domain differences reveal cognitive heterogeneity within each DNA-2 category.
+
+Rationale. The DNA-2 includes tasks involving verbal episodic memory, visuospatial episodic memory, and semantic memory under the same domain. If these tasks differ neurally from one another, this suggests that the “Memory” domain captures heterogeneous processes with distinguishable brain substrates, which has implications for the battery’s differential diagnostic power (e.g., distinguishing Alzheimer’s disease from frontotemporal dementia).
+
+5.4 Association Analysis with Clinical Subscores
+
+Beyond domain scores, the DNA-2 provides subscores that correspond to finely differentiated cognitive processes:
+
+Forgetfulness Index. (Hri – Hrd) and (Lri-E3 – Lrd). Greater forgetfulness ↔ possible impairment in consolidation ↔ greater deactivation of the TPA or DLPFC.
+
+Cue benefit. Increased recall score with cues vs. free recall (Hri-RL vs. Hri-RC, Hrd-RL vs. Hrd-RC). A greater benefit suggests a deficit in spontaneous retrieval, mediated by the DLPFC.
+
+Lri learning curve. Slope from E1 to E3. A flat curve suggests encoding difficulty ↔ lower DLPFC activation in the early trials.
+
+FF/FS ratio in Flu. The ratio of phonological to semantic fluency will distinguish between Broca’s area and TPA activation patterns.
+
+Clustering and switching in Flu. Clustering (sequences within a subcategory) is associated with TPA; switching (changes in subcategory) with DLPFC.
+
+Rationale. These qualitative subscores recorded in the annotation booklet (e.g., perseveration errors, type of learning curve, type of naming errors) enrich brain-behavior analyses beyond direct scores and may reveal neural biomarkers of clinically relevant error patterns in the early stages of dementia.
+
+6. Functional Connectivity Analysis
+
+Objective 3 of the study is to explore the relationship between resting-state functional connectivity and cognitive performance. In addition, changes in connectivity during different tasks will be explored. All connectivity analyses are considered exploratory and will be interpreted with caution.
+
+6.1 Resting-State Functional Connectivity (Resting-State FC)
+
+6.1.1 Static connectivity (Pearson correlation between ROIs)
+
+Procedure. For each participant, Pearson correlation coefficients will be calculated between the HbO (and HbR separately) time series of the 6 ROIs during the initial resting period (4 min; either only open-eye [OA] blocks for greater homogeneity, or all blocks). The r coefficients will be transformed to Fisher’s z-scores prior to group-level statistical analyses.
+
+Expected result. A 6×6 ROI connectivity matrix per participant. At the group level, positive correlations are expected between FPA–DLPFC (frontoparietal network, FPN) and positive FPA–TPA correlations (default mode network, DMN).
+
+Rationale. Resting-state connectivity reflects the intrinsic organization of brain networks. Previous studies in older adults with mild cognitive impairment (MCI) show alterations in the FPN and DMN. In cognitively healthy participants, the magnitude of resting-state connectivity predicts performance on memory and executive function tasks.
+
+6.1.2 Graph Metrics
+
+Connectivity matrices (binarized and/or weighted) will be analyzed using graph theory metrics to characterize the topology of the brain network at the global and nodal levels:
+
+Global and local efficiency. These quantify the capacity for transmitting information over long distances and locally. Higher global efficiency is expected in participants with better executive function (DLPFC as a hub).
+
+Clustering coefficient. Measures the tendency to form local clusters of strongly connected nodes. “Small-world” networks with high clustering are characteristic of a healthy brain.
+
+Nodal degree. The number of connections for each ROI. ROIs with higher degree are network hubs. The DLPFC and FPA are expected to be the main hubs.
+
+Rationale. Graph metrics capture emergent properties of the network that are not visible in pairwise correlations. In aging, the deterioration of the “small-world” topology (lower clustering relative to overall efficiency) is associated with an increased risk of dementia, even before clinical symptoms appear.
+
+6.1.3 Resting-State FC ~ Cognitive Performance
+
+Associations between resting-state connectivity indices (Fisher’s r, global efficiency) and DNA-2 scores (domain and total) will be explored, controlling for age and education. Pearson/Spearman correlations and multiple regression models analogous to those in Section 5.2 will be used.
+
+FPN/DMN Contrast ~ Cognition. Network-specific connectivity indices will be calculated: FPN = mean of FPA–DLPFC, FPA–SMA, and DLPFC–SMA correlations; DMN = mean of FPA–TPA, FPA–Broca, and T –Broca correlations. We hypothesize positive correlations between FPN and executive function scores, and between DMN and memory scores.
+
+6.2 Functional connectivity during the task (task-state FC)
+
+6.2.1 Static connectivity by domain
+
+For each participant and each cognitive domain, Pearson correlation coefficients will be calculated between the HbO time series of the 6 ROIs during the task blocks for that domain. This will yield 4 connectivity matrices (one per domain) plus the resting-state matrix. Differences between domains will be tested using mixed-effects models analogous to those used for activation.
+
+Task-FC vs. rest-FC contrast. The contrast between connectivity during the task and at rest (task-FC – rest-FC, Fisher’s z-score) will indicate which connections are modulated by cognitive demand. An increase in FPN is expected during executive and memory tasks.
+
+6.2.2 Dynamic Connectivity for Long Continuous Tasks
+
+For tasks with long, continuous blocks (Flu-FF ~61 s, Flu-FS ~62 s, Ave ~29 s, Fle ~23 s), dynamic connectivity will be calculated using correlations in sliding windows (30-second window, 5-second step size). This analysis will reveal whether connectivity between ROIs varies over the course of the task, for example, as a reflection of the progressive load during verbal fluency.
+
+State Variability Index. The standard deviation of dynamic connectivity over time serves as a measure of variability in connectivity states. Greater variability has been associated with greater cognitive reserve and neural flexibility.
+
+Rationale. Dynamic connectivity is particularly relevant for verbal fluency tasks (FF and FS), where the progression within the minute is expected to reflect active lexical search: beginning with easy access (greater FPA–Broca connectivity) and progressive depletion of the available lexicon (greater DLPFC–Broca connectivity as effort increases).
+
+6.2.3 Effectiveness of connectivity: fronto-temporal for language
+
+For language tasks (Rep, Com, Den, Flu), we will specifically investigate the connectivity between Broca’s area and the TPA and SAC areas (dorsal and ventral language connections), as well as the left–right hemispheric asymmetry of this connectivity.
+
+Rationale. The dual-pathway model of language (Hickok & Poeppel) predicts that the dorsal pathway (Broca–SMA) mediates production and repetition, while the ventral pathway (Broca–TPA) mediates semantic comprehension. Being able to dissociate these pathways using fNIRS in the context of an ecological battery would represent a significant methodological contribution.
+
+7. Additional Exploratory Analyses
+
+7.1 Hemispheric asymmetry
+
+All ROIs are bilateral. Lateralization indices (LI = (left − right) / (left + right)) will be calculated for HbO during each domain. Left lateralization is expected in language tasks (left Broca, TPA, SMA) and bilateral or right lateralization in visuospatial tasks (bilateral or right SAC).
+
+Rationale. Hemispheric lateralization is a marker of functional brain organization. A reduction in left-sided asymmetry during language tasks (a more bilateral pattern) is characteristic of normal aging and is amplified in DCL. This analysis may reveal inter-individual variability in functional organization that is not apparent from the bilateral mean.
+
+7.2 Effects of Order and Cognitive Fatigue
+
+The DNA-2 is administered in a fixed order. The order of the tasks may produce cognitive fatigue effects (greater difficulty at the end of the session) or practice effects (better performance on repeated tasks, such as the 3 Lri trials). Correlations between the β-value of each task and its ordinal position in the session will be explored, controlling for cognitive domain. A negative correlation would indicate a fatigue effect.
+
+7.3 Moderation by Clinical and Cognitive Reserve Variables
+
+The variables collected during the clinical interview will be included as moderators in the regression models:
+
+Cognitive reserve (Cognitive Reserve Questionnaire). Greater cognitive reserve is expected to reduce the frontal activation required for the same level of performance (neural efficiency hypothesis).
+
+Vascular risk (Self-Report Tool for Cardiovascular Risk). Vascular factors may alter the hemodynamic signal (increased neurovascular coupling).
+
+Subjective complaints of memory (SCD questionnaire). Individuals with SCD show subclinical fNIRS alterations in the DLPFC and FPA even with normal performance on standard tests.
+
+Anxiety and depression (HADS). Anxiety modulates prefrontal activation; depression alters affective-cognitive circuits.
+
+Rationale. This moderation analysis transforms the study from a brain-behavior correlation design into an individual differences design, with the potential to identify risk subgroups within the cognitively healthy sample and detect preclinical neural signatures of dementia.
+
+7.4 Analysis of Qualitative Errors as Variables of Interest
+
+The DNA-2 scoring booklet records standardized qualitative errors: Accuracy (Acc), Attention/Distractibility (At), Time (Ti), Initiation (In), Perseveration (Per), and Task-Specific Errors (TSE). These qualitative indicators capture aspects of cognitive processing that are not reflected in the raw score.
+
+Correlations between the frequency of each error type and ROI activation will be explored. For example, a high rate of perseveration errors could correlate with lower activation in the DLPFC (associated with response monitoring) or higher activation in the SMA (associated with automatic response production). Naming errors (Den: semantic vs. phonological vs. circumlocutions) will be examined in relation to differential activation in Broca’s area vs. the TPA.
+
+7.5 Latent Factor Model Analysis (PLS/ICA)
+
+As a complementary multivariate analysis, principal component analysis will be applied to the matrix of β-values (participants × ROI × conditions) to identify patterns of covariation between brain regions and cognitive conditions. Alternatively, Partial Least Squares (PLS) can be used to maximize the covariance between brain variables (β-ROI) and behavioral variables (DNA-2 scores), identifying latent brain-behavior patterns.
+
+Rationale. Univariate ROI analysis may miss distributed patterns of activation. PLS identifies modes of variation that are not detectable in individual analyses and is particularly well-suited for multi-domain designs such as the DNA-2.
+
+8. Methodological Considerations
+
+8.1 Handling Missing Data and Defective Channels
+
+Participants with more than 50% bad channels (SCI < 0.5) will be considered for exclusion from the main GLM analysis. However, if the bad channels are concentrated in specific ROIs, it may be possible to include the participant in the analyses of the unaffected ROIs. This decision must be documented for each subject in a data quality log.
+
+For individual channels flagged as bad, interpolation based on neighboring channels within the same ROI will be applied if available. Connectivity analyses require complete time series; if channels are missing within an ROI, the mean of the available channels will be used.
+
+8.2 Variability in Task Block Duration
+
+The duration of DNA-2 tasks varies considerably among participants (free verbal responses with no time limit in Hri, Hrd, Lri, Lrd, etc.) and among tasks (ranging from 2 to 27 items per task). For the GLM, this variability is naturally handled by modeling convolutional regressors with the HRF, where the duration of the boxcar regressor is the actual block duration for each participant. This approach is standard in fNIRS and fMRI.
+
+For dynamic connectivity analyses (sliding window), a minimum block duration of at least 2× the time window is required. Blocks with a duration of less than 60 s will be excluded from the dynamic analysis.
+
+8.3 HRF Parameters for Ecological Tasks
+
+The DNA-2 is administered in an ecological context (standard neuropsychological assessment) with variable task durations and verbal responses, which can produce non-canonical HRFs. In the pilot study, hemodynamic responses were observed that were physiologically plausible but heterogeneous across participants and tasks. It is recommended to verify the adequacy of the canonical HRF model by:
+
+Visual inspection of the GLM residuals (systematic patterns in the residuals indicate poor fit of the HRF model)
+
+Comparison of the model fit with a free HRF (FIR) for a sample of representative tasks
+
+Adjusting the model if a consistent temporal shift is detected (e.g., HRF peak at 4 s instead of 6 s)
+
+8.4 Systemic Physiological Signals
+
+The fNIRS signal is contaminated by systemic oscillations (heart rate, respiration, Mayer waves). Filtering at 0.02–0.3 Hz removes most of the cardiac noise, but Mayer oscillations (0.1 Hz) and respiratory variability (0.2–0.3 Hz) overlap with the hemodynamic signal of interest. If pulse oximeter or capnograph data are available, physiological regressors can be included in the GLM to improve the SNR.
+
+8.5 Correction for Multiple Comparisons
+
+The total number of statistical tests in this analysis plan is high. The following stepwise error-control strategy is adopted:
+
+Confirmatory analyses (Objectives 1 and 2). FDR (Benjamini-Hochberg) with q < 0.05 across the set of tests for each main analysis. All results that pass the FDR correction will be reported as confirmed.
+
+Exploratory analyses (Sections 6 and 7). FDR correction within each specific exploratory analysis, with cautious interpretation. These results will be reported as hypotheses for future studies.
+
+Uncorrected thresholds. Significant results without correction for multiple comparisons will not be reported as confirmatory, except in the context of a single, explicitly specified a priori contrast analysis.
+
+8.6 Pre-registration and reproducibility
+
+It is recommended to pre-register the confirmatory analysis plan (Sections 4 and 5) on OSF (Open Science Framework) before beginning the analysis with the full dataset, to distinguish confirmatory from exploratory analyses. All analysis code (Python with MNE/MNE-NIRS, R for statistics) must be versioned in a public repository (GitHub), and the data in BIDS format must be deposited in an open repository (OpenNeuro) upon publication of the results.
+
+9. Timeline and Priority of Analysis
+
+The analyses are organized into three phases, in order of priority from highest to lowest:
+
+Phase 1 – Confirmatory Analyses (Objectives 1 and 2)
+
+Final verification of the preprocessing pipeline across all participants. Systematic quality control (SCI, artifacts, bad channels).
+
+GLM by task and by domain. Estimation of β-values at the channel level and aggregation by ROI.
+
+Second-level analysis (mixed effects): main effect of Domain × ROI + covariates.
+
+Brain-behavior association analysis: β regression ~ DNA-2 score by domain.
+
+FDR correction and reporting of confirmatory results.
+
+Phase 2 – Specific contrasts of interest
+
+Contrasts between tasks: immediate vs. delayed, free vs. cue-based, FF vs. FS.
+
+Flu-FF vs. Flu-FS contrast with hemispheric asymmetry analysis.
+
+Lri learning curve (E1 vs. E2 vs. E3) and its correlate in the DLPFC.
+
+Analysis of qualitative subscores (forgetting index, cue benefit, clustering/switching).
+
+Phase 3 – Exploratory Analyses
+
+Static connectivity at rest (correlation matrices, graph metrics).
+
+Task-state connectivity by domain and contrast of task-FC vs. rest-FC.
+
+Dynamic connectivity for Flu-FF, Flu-FS, and Ave.
+
+Analysis of hemispheric asymmetry by domain.
+
+Moderation by cognitive reserve, vascular risk, and SCD.
+
+Analysis of qualitative errors as variables of interest.
+
+PLS/ICA multivariate analysis (if sample size permits).
+
+10. Synthesis and Link to the Study Objectives
+
+This analysis plan comprehensively covers the three study objectives and multiple complementary analytical dimensions. The following table summarizes the correspondence between objectives, analyses, and expected results:
+
+Objective
+
+Analysis
+
+Key Expected Result
+
+Objective 1: Relationship between DNA-2 performance and hemodynamic activation
+
+β-ROI regression ~ domain score (Sections 5.1–5.2)
+
+R² > 0 with ROI-specific coefficients for each domain
+
+Objective 2: Domain-specific ROI activation patterns
+
+GLM domain × ROI (Sections 4.3–4.4)
+
+Significant Domain × ROI interaction; expected dissociation in SAC (visuospatial) vs. Broca’s area (language) vs. DLPFC (executive/memory)
+
+Objective 3: Resting-state FC ~ cognitive performance
+
+Correlation between resting-state FC and DNA-2 scores (Section 6.1)
+
+FPN positively correlated with executive functions; DMN with memory
+
+Exploratory: learning
+
+Lri E1 vs. E2 vs. E3 GLM (Section 4.2.3)
+
+Progressive reduction in DLPFC activation with practice
+
+Exploratory: Subtask-specificity
+
+FF vs. FS, Hri vs. Hrd contrasts (Section 4.2.3)
+
+Dissociation between Broca’s area and TPA in fluency; FPA in delayed memory
+
+Exploratory: moderators
+
+Regression with cognitive reserve, SCD (Section 7.3)
+
+Attenuation of frontal activation at equal performance in high cognitive reserve
+
+This analysis plan was developed based on the pilot manuscript (Alzola et al., 2026, Behavior Research Methods, under review), the BIDS event file, and the DNA-2 scoring booklet. Its full implementation will yield results that (a) will validate the neural correlates of a standardized neuropsychological battery in an ecological setting, (b) will establish the regional specificity of each cognitive domain assessed by the DNA-2, and (c) will generate hypotheses regarding fNIRS biomarkers of dementia risk in cognitively healthy older adults.
+
+fNIRS Analysis Plan – Luria DNA-2 · University of Salamanca · 2026
