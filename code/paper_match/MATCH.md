@@ -2,7 +2,7 @@
 
 - Repository record: Alzola, Patricia (first author) (2026). Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study. https://doi.org/10.17605/osf.io/2k9mt
 - Association: no-paper (data statement: OSF record 10.17605/osf.io/2k9mt with raw SNIRF files of the 5 pilot subjects and the analysis plan (no paper fetched) / deposit ReferencesAndLi [...]; N: 5 pilot participants (main study target n = 77) / deposit 5 sub-* folders, 5 snirf; task: Luria Neuropsychological Diagnostic Battery for Adults 2 (DNA-2) / deposit TaskName luriadna2; device: NIRScout, 16 sources, 16 detectors, 39 channels, 3.91 Hz, 3 cm / deposit 16 sources, 16 detectors; 39 pairs; 3.90625 Hz; 760/850; authors: OSF creators Alzola P., Díez E., Contador I. / deposit same author list).
-- Match made by the facts lane against commit 6fc822df4dcadd3ec062aa2a5f07a5b7aa1b2c04; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 6fc822df4dca of this dataset.
 - Licence of the copy used: CC0.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
