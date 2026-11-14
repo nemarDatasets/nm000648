@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS during the Luria neuropsychological battery in older adults (Alzola et al. 2026)",
-  "description": "Pilot fNIRS dataset from five community-dwelling older adults recorded during administration of the Luria neuropsychological battery. The study evaluated the feasibility of functional near-infrared spectroscopy during neuropsychological testing. Data are raw continuous-wave intensity recordings at 760 and 850 nm, converted to BIDS-NIRS (SNIRF) with task events.",
-  "methods_description": "Continuous-wave fNIRS (760 and 850 nm) was recorded in 5 older adults during the Luria neuropsychological battery. Source SNIRF files were converted to BIDS without filtering or resampling, and event markers were retained as events.tsv files.",
+  "title": "fNIRS during rest and the Luria neuropsychological battery in community-dwelling older adults (Alzola et al. 2026)",
+  "description": "This dataset contains raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from a pilot study of five community-dwelling older adults. Recordings were acquired at rest and during administration of the Luria Neuropsychological Diagnostic Battery for Adults 2 (DNA-2), with the aim of evaluating the feasibility of fNIRS during neuropsychological testing. Data are provided in BIDS-NIRS format as SNIRF files with task events and optode positions.",
+  "methods_description": "fNIRS was recorded with a NIRScout system using 16 sources and 16 detectors (39 channels, 30 mm source-detector distance) at 760 and 850 nm, sampled at about 3.91 Hz. Optodes covered prefrontal and supplementary motor regions. Participants performed the Luria DNA-2 battery, and stimulus events were stored in the SNIRF files.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -30,13 +30,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D009483"
     },
     {
-      "term": "Luria battery"
+      "term": "Luria neuropsychological battery"
     },
     {
       "term": "older adults"
     },
     {
-      "term": "SNIRF"
+      "term": "prefrontal cortex"
     }
   ],
   "related_identifiers": [
@@ -77,5 +77,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "5c71ec5318f9d5a1dafbdf0d648cc13aae87b16ee94be1bf9de50cb9e112d690"
+  "source_hash": "4816f3e06c84df9e2c1fdf705d5cf19e4961b008d5b36e0cfbf2e6f2d358c174"
 }
