@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during rest and the Luria neuropsychological battery in community-dwelling older adults (Alzola et al. 2026)",
-  "description": "This dataset contains raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from a pilot study of five community-dwelling older adults. Recordings were acquired at rest and during administration of the Luria Neuropsychological Diagnostic Battery for Adults 2 (DNA-2), with the aim of evaluating the feasibility of fNIRS during neuropsychological testing. Data are provided in BIDS-NIRS format as SNIRF files with task events and optode positions.",
-  "methods_description": "fNIRS was recorded with a NIRScout system using 16 sources and 16 detectors (39 channels, 30 mm source-detector distance) at 760 and 850 nm, sampled at about 3.91 Hz. Optodes covered prefrontal and supplementary motor regions. Participants performed the Luria DNA-2 battery, and stimulus events were stored in the SNIRF files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot study of five community-dwelling older adults. Participants were recorded at rest and during the Luria Neuropsychological Diagnostic Battery for Adults (DNA-2), to evaluate the feasibility of fNIRS during neuropsychological assessment. Data are raw continuous-wave intensity recordings at 760 and 850 nm, converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Recordings were acquired with a NIRScout system (16 sources, 16 detectors, 39 channels, 3.91 Hz sampling rate, 3 cm source-detector distance) at 760 and 850 nm. Optodes covered prefrontal and supplementary motor regions. Raw SNIRF files were converted to BIDS without filtering or resampling, with events taken from the stimulus markers.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -20,20 +20,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Neuropsychological Tests",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009483"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "Luria neuropsychological battery"
     },
     {
       "term": "older adults"
+    },
+    {
+      "term": "resting state"
     },
     {
       "term": "prefrontal cortex"
@@ -77,5 +73,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "4816f3e06c84df9e2c1fdf705d5cf19e4961b008d5b36e0cfbf2e6f2d358c174"
+  "source_hash": "09ddaa12daa30475a2a37e879bcf6e7bf7ccad605ba5b89ad8f78d214a7d1059"
 }
