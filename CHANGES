@@ -1,3 +1,8 @@
+1.0.9 2026-11-29
+  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/osf_2k9mt/ (1: Analysis_Plan_fNIRS_LuriaDNA2 english.docx).
+  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
+  - Version in dataset_description.json set to 1.0.9 (was 1.0.8).
+
 1.0.8 2026-11-29
   - Added EthicsApprovals to dataset_description.json and an Ethics section to the README, quoted verbatim from https://doi.org/10.17605/osf.io/2k9mt.
   - Version in dataset_description.json set to 1.0.8. No data file changed.
