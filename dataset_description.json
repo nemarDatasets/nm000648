@@ -27,5 +27,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.7"
+  "EthicsApprovals": [
+    "Bioethics Committee of the University of Salamanca (ID: 1167)"
+  ],
+  "Version": "1.0.8"
 }

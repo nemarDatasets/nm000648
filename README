@@ -68,3 +68,11 @@ This repository contains the data and analytical resources from a pilot study in
 - Filled in from the repository record (1): ManufacturersModelName = NIRScout in *_nirs.json (5 files) (doi:10.17605/osf.io/2k9mt, attached document Analysis_Plan_fNIRS_LuriaDNA2 english.docx > Analysis_Plan_fNIRS_LuriaDNA2 english.docx, paragraph 69).
 - Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (3): placement.sd_distance_mm (30); placement.regions (frontopolar area, dorsolateral prefrontal cortex, supplementary motor area, Broc [...]); participants.population (older adults).
 - Disagrees (0): nothing.
+
+## Ethics
+
+From the source publication (doi:10.17605/osf.io/2k9mt; text read at https://osf.io/nejpb (OSF registration of project osf.io/2k9mt; Analysis_Plan_fNIRS_LuriaDNA2 english.docx, file in the same OSF project)):
+
+> This protocol has been approved by the Bioethics Committee of the University of Salamanca (ID: 1167) and adheres to the fundamental principles set out in the Declaration of Helsinki (1964-2013).
+
+`EthicsApprovals` in dataset_description.json gives the committee and approval number as printed there.
