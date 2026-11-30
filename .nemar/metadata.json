@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during rest and the Luria neuropsychological battery in community-dwelling older adults (Alzola et al. 2026)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot study of five community-dwelling older adults. Recordings were made during rest and during administration of the Luria Neuropsychological Diagnostic Battery for Adults 2 (DNA-2). The aim was to assess the feasibility of fNIRS during neuropsychological testing. Data are provided in BIDS-NIRS format as SNIRF raw continuous-wave intensity files with task events.",
-  "methods_description": "Recordings used a NIRScout system with 16 sources and 16 detectors forming 39 channels (30 mm source-detector distance), at wavelengths of 760 and 850 nm and a sampling rate of about 3.91 Hz. Optodes covered prefrontal and supplementary motor regions. Participants completed the Luria DNA-2 battery, and stimulus events were recorded in the SNIRF files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot study of five community-dwelling older adults. Recordings were made at rest and during the Luria Neuropsychological Diagnostic Battery for Adults (DNA-2) to assess the feasibility of fNIRS during neuropsychological testing. Data are raw continuous-wave intensity in SNIRF format, organized in BIDS-NIRS, with task event markers.",
+  "methods_description": "Data were recorded with a NIRScout system using 16 sources and 16 detectors forming 39 channels (3 cm source-detector distance) at 760 and 850 nm, sampled at about 3.91 Hz. Coverage included prefrontal and supplementary motor regions. Participants performed the Luria DNA-2 battery while stimulus and event markers were stored in the SNIRF files.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -76,5 +76,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "061b84d92742a5fb23f72e2cf18530db6200fc570d6d60ede58b94e69d1c1b49"
+  "source_hash": "dedac7514fd1a9311dbf5ee8741dfcabbca6f72450077e24a18dec623af8a9c1"
 }
