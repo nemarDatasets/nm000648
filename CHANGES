@@ -1,3 +1,11 @@
+1.0.10 2026-11-30
+  - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded').
+  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
+  - sourcedata/README: heading no longer calls this copy private.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.10 (was 1.0.9).
+
 1.0.9 2026-11-29
   - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/osf_2k9mt/ (1: Analysis_Plan_fNIRS_LuriaDNA2 english.docx).
   - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
