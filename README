@@ -1,10 +1,15 @@
-# fNIRS during rest and the Luria neuropsychological battery in community-dwelling older adults (Alzola et al. 2026)
+# Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR BIDS deposit converted from the public source release to BIDS-NIRS (BIDS 1.10, SNIRF) without signal changes. Please cite the original release (see Citation).
 
 ## Original description (repository metadata, shortened)
 
 This repository contains the data and analytical resources from a pilot study involving community-dwelling older adults (N = 5). The primary goal of this research was to evaluate the feasibility of using functional near-infrared spectroscopy (fNIRS) during the application of the Luria [...]
+
+
+## Citation and contact
+
+Alzola, Patricia, Díez, Emiliano, Contador, Israel. "Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study". https://osf.io/2k9mt. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -14,6 +19,17 @@ This repository contains the data and analytical resources from a pilot study in
 - Creators (repository metadata): Alzola, Patricia; Díez, Emiliano; Contador, Israel
 - Publication year: 2026
 - Licence stated by the source: unknown (no licence stated; private copy, not for redistribution)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: unknown. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (confirmation was requested from the author and is pending).
+- Ethics approvals recorded in dataset_description.json: Bioethics Committee of the University of Salamanca (ID: 1167).
+
+
+## At a glance
+
+- 5 participant(s); 5 SNIRF recording(s); task(s): luriadna2; device (sidecar): NIRScout; sampling 3.90625 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

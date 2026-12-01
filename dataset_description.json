@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS during rest and the Luria neuropsychological battery in community-dwelling older adults (Alzola et al. 2026)",
+  "Name": "Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "unknown",
@@ -17,18 +17,18 @@
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "4efc8a880f",
       "CodeURL": "https://github.com/nemarDatasets/nm000648/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "Description": "Conversion of the public release to BIDS-NIRS for this NEMAR deposit"
     }
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17605/osf.io/2k9mt",
+      "DOI": "10.17605/osf.io/2k9mt",
       "URL": "https://osf.io/2k9mt"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "HowToAcknowledge": "Please cite Alzola, Patricia, Díez, Emiliano, Contador, Israel. \"Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study\". https://osf.io/2k9mt, and this NEMAR deposit.",
   "EthicsApprovals": [
     "Bioethics Committee of the University of Salamanca (ID: 1167)"
   ],
-  "Version": "1.0.10"
+  "Version": "1.0.12"
 }
