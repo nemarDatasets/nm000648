@@ -1,18 +1,47 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from a pilot study of five community-dwelling older adults performing tasks from the Luria Neuropsychological Diagnostic Battery for Adults 2 (DNA-2). The study evaluated the feasibility of fNIRS during neuropsychological testing, targeting prefrontal and motor regions. Data are provided in BIDS-NIRS format as SNIRF continuous-wave intensity recordings (760/850 nm) with task events.",
-  "methods_description": "Continuous-wave fNIRS recorded with a NIRScout system (16 sources, 16 detectors, 39 channels, 3.90625 Hz, wavelengths 760 and 850 nm, 3 cm source-detector distance) while participants performed the Luria DNA-2 battery. Recordings were converted to SNIRF/BIDS without signal changes.",
-  "license": "unknown",
+  "pipeline_stage": "enriched",
+  "title": "An fNIRS Study using the Luria Neuropsychological Battery for Older Adults: Pilot fNIRS Data, Analysis Plan, and Preliminary Code",
+  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings from five community-dwelling older adults performing the Luria Neuropsychological Diagnosis for Adults 2 (Luria DNA-2) battery. The dataset is a BIDS-NIRS conversion of the authors' SNIRF files and accompanies an analysis plan and preliminary code. It supports work on bringing neuroimaging into real-world neuropsychological assessment in aging.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout system using 16 sources and 16 detectors, giving 78 channels (39 source-detector pairs at 760 and 850 nm) sampled at 3.90625 Hz. Each of the 5 participants contributed one recording during the Luria DNA-2 battery, with 2329 events in total. The protocol was approved by the Bioethics Committee of the University of Salamanca.",
+  "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
     "Alzola, Patricia": {
       "orcid": "0000-0002-8617-9691"
     },
-    "Díez, Emiliano": {},
+    "Díez, Emiliano": {
+      "orcid": "0000-0001-7894-3998",
+      "affiliations": [
+        {
+          "name": "Universidad de Salamanca",
+          "identifier": "https://ror.org/02f40zc51",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Instituto Universitario de Integración en la Comunidad",
+          "identifier": "https://ror.org/00gjnn020",
+          "scheme": "ROR"
+        }
+      ]
+    },
     "Contador, Israel": {
       "orcid": "0000-0002-7841-1307"
+    },
+    "Alzola Bordón, Patricia": {
+      "orcid": "0000-0002-8617-9691",
+      "affiliations": [
+        {
+          "name": "Universidad de Salamanca",
+          "identifier": "https://ror.org/02f40zc51",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Instituto Universitario de Integración en la Comunidad",
+          "identifier": "https://ror.org/00gjnn020",
+          "scheme": "ROR"
+        }
+      ]
     }
   },
   "keywords": [
@@ -26,17 +55,17 @@
       "term": "older adults"
     },
     {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "Neuropsychological Tests",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009483"
+      "term": "neuropsychological assessment"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Aging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
     }
   ],
   "related_identifiers": [
@@ -54,6 +83,16 @@
       "identifier": "https://nemar.org/dataset/nm000648",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.25597920",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1111/jnp.70096",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -62,9 +101,10 @@
     "nirs"
   ],
   "sizes": [
-    "63.09 MB (10 files)"
+    "42.91 MB (7 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -74,5 +114,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1ec91f46422a278705a85fb806ba2d5151cb9ceffbce4d5b5005c8d6757aa132"
+  "source_hash": "a27f299e7926e92bed593bd5cd63746c63ff335e624678c035b7ed4e5bfd260f"
 }
