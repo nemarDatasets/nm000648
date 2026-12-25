@@ -6,7 +6,7 @@ fNIRS recordings from a pilot study with 5 community-dwelling older adults durin
 
 - Zenodo record: https://zenodo.org/records/25597920 (DOI https://doi.org/10.5281/zenodo.25597920), published 2026-12-24.
 - Creators: Alzola Bordón, Patricia; Díez, Emiliano; Contador, Israel (University of Salamanca).
-- Study protocol registration and OSF project: https://osf.io/2k9mt
+- Study protocol registration: https://doi.org/10.17605/OSF.IO/NEJPB
 - Related article listed by the Zenodo record: https://doi.org/10.1111/jnp.70096
 
 ## Licence
