@@ -1,9 +1,9 @@
 # Review packet: osf_2k9mt
 
 - cid: osf:2k9mt | family: snirf | census format: snirf | device: unknown | licence: unknown | census hours 4.6 | census participants 5
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/osf_2k9mt/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/4efc8a880f/scripts/fnirs_bids (commit 4efc8a880f)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/4efc8a880f/scripts/fnirs_bids/configs/osf_2k9mt.json
+- BIDS tree: <local>/fnirs-bids-20261104/work/osf_2k9mt/bids
+- converter snapshot: <local>/fnirs-bids-20261104/code/4efc8a880f/scripts/fnirs_bids (commit 4efc8a880f)
+- dataset config: <local>/fnirs-bids-20261104/code/4efc8a880f/scripts/fnirs_bids/configs/osf_2k9mt.json
 
 ## Gate report
 ```json

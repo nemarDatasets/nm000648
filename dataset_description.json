@@ -1,16 +1,17 @@
 {
-  "Name": "Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study",
+  "Name": "An fNIRS Study using the Luria Neuropsychological Battery for Older Adults: Pilot fNIRS Data, Analysis Plan, and Preliminary Code",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "License": "unknown",
+  "License": "CC-BY-4.0",
   "Authors": [
-    "Alzola, Patricia",
+    "Alzola Bordón, Patricia",
     "Díez, Emiliano",
     "Contador, Israel"
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.25597920",
     "https://doi.org/10.17605/osf.io/2k9mt",
-    "https://osf.io/2k9mt"
+    "https://doi.org/10.1111/jnp.70096"
   ],
   "GeneratedBy": [
     {
@@ -22,13 +23,14 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.17605/osf.io/2k9mt",
-      "URL": "https://osf.io/2k9mt"
+      "URL": "https://zenodo.org/records/25597920",
+      "DOI": "10.5281/zenodo.25597920",
+      "Version": "10.5281/zenodo.25597920"
     }
   ],
-  "HowToAcknowledge": "Please cite Alzola, Patricia, Díez, Emiliano, Contador, Israel. \"Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study\". https://osf.io/2k9mt, and this NEMAR deposit.",
+  "HowToAcknowledge": "Cite Alzola Bordón P., Díez E., Contador I. (2026). An fNIRS Study using the Luria Neuropsychological Battery for Older Adults: Pilot fNIRS Data, Analysis Plan, and Preliminary Code. Zenodo. https://doi.org/10.5281/zenodo.25597920 (CC BY 4.0).",
   "EthicsApprovals": [
-    "Bioethics Committee of the University of Salamanca (ID: 1167)"
+    "This protocol has been approved by the Bioethics Committee of the University of Salamanca (ID: 1167) and adheres to the fundamental principles set out in the Declaration of Helsinki (1964-2013)."
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.13"
 }

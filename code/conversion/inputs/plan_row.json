@@ -13,6 +13,6 @@
  "size_gb": "0.02",
  "n_files": "4",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/2k9mt",
+ "local_path": "<local>/fnirs500-20261103/data/osf/2k9mt",
  "title": "Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study"
 }

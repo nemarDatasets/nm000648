@@ -9,3 +9,5 @@
 - processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
 - summary.json: conversion summary written by the converter.
 - Left out by the privacy screen (1 files): code/review/osf_2k9mt.md (date)
+
+Note (2026-12-25): sourcedata/ is no longer part of this copy, and licence or source statements in the older reports under code/ predate the Zenodo record 10.5281/zenodo.25597920 (CC-BY-4.0).
