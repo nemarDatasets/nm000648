@@ -7,9 +7,6 @@
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Alzola, Patricia": {
-      "orcid": "0000-0002-8617-9691"
-    },
     "Díez, Emiliano": {
       "orcid": "0000-0001-7894-3998",
       "affiliations": [
@@ -70,7 +67,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.17605/osf.io/2k9mt",
+      "identifier": "10.5281/zenodo.25597920",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     },
