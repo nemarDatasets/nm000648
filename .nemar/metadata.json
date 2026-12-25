@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An fNIRS Study using the Luria Neuropsychological Battery for Older Adults: Pilot fNIRS Data, Analysis Plan, and Preliminary Code",
-  "description": "This dataset contains pilot functional near-infrared spectroscopy (fNIRS) recordings from five community-dwelling older adults performing the Luria Neuropsychological Diagnosis for Adults 2 (Luria DNA-2) battery. Data were acquired with a NIRx NIRScout continuous-wave system (78 channels at 760 and 850 nm) and converted to BIDS-NIRS from the authors' SNIRF files. Montage and signal quality derivatives are included to support the accompanying analysis plan and preliminary code.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout system using 16 sources and 16 detectors (39 source-detector pairs, 78 channels at 760 and 850 nm) sampled at 3.90625 Hz while participants completed the Luria DNA-2 battery. Each of the 5 participants has one recording, with 2329 events in total.",
+  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings from five community-dwelling older adults performing the Luria Neuropsychological Diagnosis for Adults 2 (Luria DNA-2) battery. The dataset is a BIDS-NIRS conversion of the authors' SNIRF files and includes event annotations, a montage description, and a signal quality report. It supports the study's protocol on the neural correlates of a real-world neuropsychological assessment in older adults.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout system using 16 sources and 16 detectors. This gave 78 channels (39 source-detector pairs at 760 and 850 nm), sampled at 3.90625 Hz. Each of the 5 participants has one recording during the Luria DNA-2 task. The study was approved by the Bioethics Committee of the University of Salamanca.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -60,6 +60,14 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
+      "term": "Neuropsychological Tests",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Aged",
+      "subject_scheme": "MeSH"
+    },
+    {
       "term": "pilot study"
     }
   ],
@@ -109,5 +117,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e6536989189e13867cebb935eac679b026094c75c27633748516cef38ccaf8ec"
+  "source_hash": "3877fdd4da81fb70dc9135651dd889f5cc4d32f968ff6d4525dc3f625818b8c1"
 }
