@@ -6,5 +6,6 @@
   "NIRSDetectorOptodeCount": 16,
   "RecordingDuration": 3388.67,
   "RecordingType": "continuous",
-  "ManufacturersModelName": "NIRScout"
+  "ManufacturersModelName": "NIRScout",
+  "Manufacturer": "NIRx"
 }

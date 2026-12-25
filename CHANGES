@@ -1,3 +1,10 @@
+1.0.14 2026-12-25
+  - README Ethics: the quoted approval sentence is from the authors' OSF preregistration (NEJPB). Version 1.0.13 wrongly named the analysis plan as its source. The quote itself is unchanged.
+  - ReferencesAndLinks: protocol preregistration added; it is a reference, not the source of the recordings.
+  - *_nirs.json: Manufacturer NIRx added to 5 sidecars, as stated in the preregistration.
+  - code/README: says that the source files must be downloaded before run.sh is used.
+  - No recording, channel or event file changed.
+
 1.0.13 2026-12-25
   - Source is now the authors' Zenodo record https://doi.org/10.5281/zenodo.25597920 (published 2026-12-24); licence CC-BY-4.0 as stated there (was unknown).
   - Name and Authors follow the Zenodo record; EthicsApprovals is the full sentence of the authors' analysis plan.

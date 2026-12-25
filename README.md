@@ -6,7 +6,7 @@ fNIRS recordings from a pilot study with 5 community-dwelling older adults durin
 
 - Zenodo record: https://zenodo.org/records/25597920 (DOI https://doi.org/10.5281/zenodo.25597920), published 2026-12-24.
 - Creators: Alzola Bordón, Patricia; Díez, Emiliano; Contador, Israel (University of Salamanca).
-- Study protocol registration: https://doi.org/10.17605/OSF.IO/NEJPB
+- Study protocol: preregistered by the authors on OSF Registries on 2026-09-11 (registration NEJPB; link in `ReferencesAndLinks` of dataset_description.json). It is the protocol, not the source of the recordings.
 - Related article listed by the Zenodo record: https://doi.org/10.1111/jnp.70096
 
 ## Licence
@@ -15,7 +15,7 @@ CC BY 4.0, as stated by the Zenodo record. See LICENSE.
 
 ## Ethics
 
-From the authors' analysis plan in the Zenodo record (Analysis_Plan_fNIRS_LuriaDNA2 english.docx):
+From the authors' OSF preregistration of this study protocol (NEJPB, linked in `ReferencesAndLinks`), which also describes the pilot testing with N = 5 participants:
 
 > This protocol has been approved by the Bioethics Committee of the University of Salamanca (ID: 1167) and adheres to the fundamental principles set out in the Declaration of Helsinki (1964-2013).
 
