@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "An fNIRS Study using the Luria Neuropsychological Battery for Older Adults: Pilot fNIRS Data, Analysis Plan, and Preliminary Code",
-  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings from five community-dwelling older adults performing the Luria Neuropsychological Diagnosis for Adults 2 (Luria DNA-2) battery. The dataset is a BIDS-NIRS conversion of the authors' SNIRF files and accompanies an analysis plan and preliminary code. It supports work on bringing neuroimaging into real-world neuropsychological assessment in aging.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout system using 16 sources and 16 detectors, giving 78 channels (39 source-detector pairs at 760 and 850 nm) sampled at 3.90625 Hz. Each of the 5 participants contributed one recording during the Luria DNA-2 battery, with 2329 events in total. The protocol was approved by the Bioethics Committee of the University of Salamanca.",
+  "description": "This dataset contains pilot functional near-infrared spectroscopy (fNIRS) recordings from five community-dwelling older adults performing the Luria Neuropsychological Diagnosis for Adults 2 (Luria DNA-2) battery. Data were acquired with a NIRx NIRScout continuous-wave system (78 channels at 760 and 850 nm) and converted to BIDS-NIRS from the authors' SNIRF files. Montage and signal quality derivatives are included to support the accompanying analysis plan and preliminary code.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout system using 16 sources and 16 detectors (39 source-detector pairs, 78 channels at 760 and 850 nm) sampled at 3.90625 Hz while participants completed the Luria DNA-2 battery. Each of the 5 participants has one recording, with 2329 events in total.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -60,9 +60,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Aging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+      "term": "pilot study"
     }
   ],
   "related_identifiers": [
@@ -82,14 +80,14 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.5281/zenodo.25597920",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
       "identifier": "10.1111/jnp.70096",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.17605/osf.io/nejpb",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -111,5 +109,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a27f299e7926e92bed593bd5cd63746c63ff335e624678c035b7ed4e5bfd260f"
+  "source_hash": "e6536989189e13867cebb935eac679b026094c75c27633748516cef38ccaf8ec"
 }
