@@ -1,6 +1,0 @@
-Repository record: Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study
-DOI: https://doi.org/10.17605/osf.io/2k9mt
-Journal / year: n/a 2026
-File: 10.17605_osf.io_2k9mt.txt: plain text of the copy at https://api.datacite.org/dois/10.17605%2Fosf.io%2F2k9mt (n/a); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC0 (https://creativecommons.org/publicdomain/zero/1.0/); redistribution allowed. Source of the licence statement: text/nm000648.meta.json (licence_of_this_copy); text record text/nm000648.txt; retrieved 2026-11-08T15:41:37Z.
-Please cite the repository record; the licence terms above apply to these files.
