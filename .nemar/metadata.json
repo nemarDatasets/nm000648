@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural Correlates of the Luria Neuropsychological Battery for Older Adults: Raw data and preprocessing pipeline for fNIRS pilot study",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from a pilot study of five community-dwelling older adults. The study evaluated the feasibility of recording fNIRS during administration of the Luria Neuropsychological Diagnostic Battery for Adults 2 (DNA-2). Data are provided in BIDS-NIRS format (SNIRF) together with a preprocessing pipeline.",
-  "methods_description": "Continuous-wave fNIRS recorded with a NIRScout system (16 sources, 16 detectors, 39 channels, 760/850 nm, 3.91 Hz, 3 cm source-detector distance) while participants performed the Luria DNA-2 battery. Recordings were converted to SNIRF/BIDS without signal changes.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from a pilot study of five community-dwelling older adults performing tasks from the Luria Neuropsychological Diagnostic Battery for Adults 2 (DNA-2). The study evaluated the feasibility of fNIRS during neuropsychological testing, targeting prefrontal and motor regions. Data are provided in BIDS-NIRS format as SNIRF continuous-wave intensity recordings (760/850 nm) with task events.",
+  "methods_description": "Continuous-wave fNIRS recorded with a NIRScout system (16 sources, 16 detectors, 39 channels, 3.90625 Hz, wavelengths 760 and 850 nm, 3 cm source-detector distance) while participants performed the Luria DNA-2 battery. Recordings were converted to SNIRF/BIDS without signal changes.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -20,19 +20,23 @@
       "term": "fNIRS"
     },
     {
-      "term": "Luria Neuropsychological Battery"
+      "term": "Luria neuropsychological battery"
     },
     {
       "term": "older adults"
     },
     {
-      "term": "neuropsychological assessment"
-    },
-    {
       "term": "prefrontal cortex"
     },
     {
-      "term": "pilot study"
+      "term": "Neuropsychological Tests",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009483"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -61,7 +65,6 @@
     "63.09 MB (10 files)"
   ],
   "formats": [
-    ".ipynb",
     ".json",
     ".md",
     ".py",
@@ -69,8 +72,7 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "18672e3068bc5e5149add4ecd0a51bad4da1a9b88f6660641a12fe55155c55a7"
+  "source_hash": "1ec91f46422a278705a85fb806ba2d5151cb9ceffbce4d5b5005c8d6757aa132"
 }
