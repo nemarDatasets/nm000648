@@ -22,14 +22,14 @@ From the authors' OSF preregistration of this study protocol (NEJPB, linked in `
 ## Contents
 
 - 5 participants (sub-P01 to sub-P05, the labels used by the source), one recording each, task `luriadna2`, 4.6 h in total.
-- NIRx NIRScout, 16 sources, 16 detectors, 78 continuous-wave channels (39 pairs at 760 and 850 nm), 3.90625 Hz.
+- NIRx NIRScout, 16 sources, 16 detectors, 78 continuous-wave channels (39 pairs at 760 and 850 nm), sampled at 3.90625 Hz (3.91 Hz when rounded).
 - 2329 events in the events.tsv files; `trial_type` is the stimulus name stored in the source SNIRF file.
 - derivatives/fnirs-montage/: montage description. derivatives/neuralreport/: signal quality report.
 - participants.tsv holds only participant_id; the source gives no per-participant demographics.
 
 ## Conversion
 
-The signal and time arrays of all 5 recordings were compared with `fNIRS_pilot_snirfs.zip` of the Zenodo record and are identical. SNIRF metadata tags were reduced during conversion (subject label, coarsened or removed date, technical tags only). Optode positions are kept as stored in the source files.
+The signal and time arrays of all 5 recordings were compared with `fNIRS_pilot_snirfs.zip` of the Zenodo record and are identical. SNIRF metadata tags were reduced during conversion (subject label, technical tags only; measurement date and time are the placeholders 1970-01-01 and 00:00:00Z). Optode positions are kept as stored in the source files.
 
 ## Not included
 

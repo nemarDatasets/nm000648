@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-25T15:56:11+00:00",
+  "generated_at": "2026-12-26T10:59:44+00:00",
   "dataset_id": "nm000648",
   "dataset_title": "An fNIRS Study using the Luria Neuropsychological Battery for Older Adults: Pilot fNIRS Data, Analysis Plan, and Preliminary Code",
   "modality": "fnirs",
@@ -206,7 +206,7 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261225T155534Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261226T105909Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
@@ -224,36 +224,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "b765aa7ea62a28ab",
+      "cache_root": "69616b0738130b23",
       "complete": true
     },
-    "generated_at": "2026-12-25T15:55:34+00:00",
-    "invocation_id": "5e53b0647d7e49a38e452e235894f958",
+    "generated_at": "2026-12-26T10:59:09+00:00",
+    "invocation_id": "a552df559eed45f680c787ff753e70ac",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00040161609649658203,
-        "overview": 0.0012055635452270508,
-        "data_volume": 0.003956034779548645,
-        "study_overview": 11.756384029984474,
-        "sensor3d": 0.00039853155612945557,
-        "events": 0.01729966700077057,
-        "evoked": 8.38935375213623e-06,
-        "decoding": 5.304813385009766e-06,
-        "drop_grid": 6.3478946685791016e-06,
-        "encoding": 6.213784217834473e-06,
-        "connectivity": 4.0531158447265625e-06,
-        "config": 0.24093493819236755,
-        "runtime": 0.0003077983856201172
+        "verdict": 0.0003427863121032715,
+        "overview": 0.0009471327066421509,
+        "data_volume": 0.0037571340799331665,
+        "study_overview": 10.09895645081997,
+        "sensor3d": 0.0005506128072738647,
+        "events": 0.0164690762758255,
+        "evoked": 6.750226020812988e-06,
+        "decoding": 3.1739473342895508e-06,
+        "drop_grid": 4.559755325317383e-06,
+        "encoding": 4.06801700592041e-06,
+        "connectivity": 5.4389238357543945e-06,
+        "config": 0.33256401121616364,
+        "runtime": 0.0002537369728088379
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-25T15:55:34+00:00",
+      "recorded_at": "2026-12-26T10:59:09+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -261,19 +261,19 @@
         "cluster": "inline",
         "analysis": "77cf1e970aef43f976c35967c7c34b281ebb4adf1d9ff4cf2a113f71960fecb5"
       },
-      "total_s": 22.995409339666367,
-      "accounted_s": 16.229056373238564,
-      "overhead_s": 6.766352966427803,
+      "total_s": 20.594315975904465,
+      "accounted_s": 12.097408562898636,
+      "overhead_s": 8.496907413005829,
       "phases": {
-        "events loading (Study.run)": 1.1423842757940292,
-        "events url map": 2.4744598865509033,
-        "figures build": 0.0025717467069625854,
-        "verdict": 0.001123383641242981,
-        "report + figures": 12.608517080545425
+        "events loading (Study.run)": 0.9303102791309357,
+        "events url map": 0.0061078667640686035,
+        "figures build": 0.001378968358039856,
+        "verdict": 0.0005379915237426758,
+        "report + figures": 11.159073457121849
       },
       "steps": {}
     },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261225T155534Z_validation.single.html"
+    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T105909Z_validation.single.html"
   },
   "failures": []
 }
