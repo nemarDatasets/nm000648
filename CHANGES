@@ -1,3 +1,9 @@
+1.0.15 2026-12-26
+  - code/: remaining local paths and job names replaced by placeholders; code/README says so.
+  - code/review/: the review packet of the first conversion is marked as superseded, because it predates the CC BY 4.0 Zenodo record.
+  - CHANGES: older entries no longer give paths of source files that were removed on 2026-12-25.
+  - No recording, channel or event file changed.
+
 1.0.14 2026-12-25
   - README Ethics: the quoted approval sentence is from the authors' OSF preregistration (NEJPB). Version 1.0.13 wrongly named the analysis plan as its source. The quote itself is unchanged.
   - ReferencesAndLinks: protocol preregistration added; it is a reference, not the source of the recordings.
@@ -25,10 +31,10 @@
   - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
 
 1.0.10 2026-11-30
-  - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded').
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - README and the readme of the source files: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded').
+  - README: the mapping from source codes to BIDS labels is stated to be in a table next to the source files (it said the mapping was not included).
   - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
-  - sourcedata/README: heading no longer calls this copy private.
+  - Readme of the source files: heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.10 (was 1.0.9).
 
@@ -61,7 +67,7 @@
 
 1.0.2
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 6fc822df4dca; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.17605_osf.io_2k9mt.txt, LICENSE.txt (CC0).
+  - Plain text of the source record added next to the source files: 10.17605_osf.io_2k9mt.txt, LICENSE.txt (CC0).
   - *_nirs.json: ManufacturersModelName added to 5 sidecar files (descriptive fields stated by the repository record); no value from the data changed.
 
 1.0.1

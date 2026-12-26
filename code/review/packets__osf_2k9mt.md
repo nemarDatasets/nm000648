@@ -1,7 +1,9 @@
 # Review packet: osf_2k9mt
 
+> Superseded. This packet records the first conversion from the OSF project, before the authors published the recordings under CC BY 4.0 (https://doi.org/10.5281/zenodo.25597920, 2026-12-24). Its statements that the licence is unknown and that the copy is not for publication no longer apply; see the README and LICENSE at the dataset root.
+
 - cid: osf:2k9mt | family: snirf | census format: snirf | device: unknown | licence: unknown | census hours 4.6 | census participants 5
-- BIDS tree: <local>/fnirs-bids-20261104/work/osf_2k9mt/bids
+- BIDS tree: <local>/fnirs-bids-20261104/<work>/osf_2k9mt/bids
 - converter snapshot: <local>/fnirs-bids-20261104/code/4efc8a880f/scripts/fnirs_bids (commit 4efc8a880f)
 - dataset config: <local>/fnirs-bids-20261104/code/4efc8a880f/scripts/fnirs_bids/configs/osf_2k9mt.json
 
