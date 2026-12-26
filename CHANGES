@@ -71,7 +71,7 @@
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
 1.0.2
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 6fc822df4dca; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Paper/report match (Bruno 2026-11-08): internal paper-match directory (removed) (match.json: the facts-lane match made against commit 6fc822df4dca; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
   - Plain text of the source record added next to the source files: 10.17605_osf.io_2k9mt.txt, LICENSE.txt (CC0).
   - *_nirs.json: ManufacturersModelName added to 5 sidecar files (descriptive fields stated by the repository record); no value from the data changed.
 
