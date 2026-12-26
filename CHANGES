@@ -71,7 +71,7 @@
   - *_nirs.json: ManufacturersModelName added to 5 sidecar files (descriptive fields stated by the repository record); no value from the data changed.
 
 1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (4 files, 21,243,585 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - sourcedata/ added: the original release files exactly as downloaded (4 files, 21,243,585 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (in the readme of the source files).
   - code/ added: converter snapshot 4efc8a880f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
