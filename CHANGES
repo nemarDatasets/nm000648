@@ -1,4 +1,5 @@
 1.0.16 2026-12-26
+  - Marked 9 channels without usable light bad (source 13 at 760 nm in sub-P02, sub-P04 and sub-P05). README: new section Channel quality with the rule. No recording changed.
   - SNIRF files: MeasurementTime set to the placeholder 00:00:00Z in all 5 recordings. Every other stored value is unchanged.
   - README: rounded sampling rate (3.91 Hz) and the date and time placeholders stated.
   - derivatives/neuralreport/: regenerated.
