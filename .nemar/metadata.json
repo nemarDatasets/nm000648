@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An fNIRS Study using the Luria Neuropsychological Battery for Older Adults: Pilot fNIRS Data, Analysis Plan, and Preliminary Code",
-  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings from five community-dwelling older adults performing the Luria Neuropsychological Diagnosis for Adults 2 (Luria DNA-2) battery. The data were recorded with a NIRx NIRScout system (78 continuous-wave channels) and converted to BIDS-NIRS from the authors' SNIRF files. The dataset supports a preregistered protocol on the neural correlates of the Luria battery in older adults.",
-  "methods_description": "Continuous-wave fNIRS recorded with a NIRx NIRScout using 16 sources and 16 detectors, giving 39 source-detector pairs (78 channels) at 760 and 850 nm, sampled at 3.90625 Hz. Each of the five participants completed one recording of the Luria DNA-2 task, with 2329 events in total. The BIDS conversion was checked against the source SNIRF files and the signal and time arrays are identical.",
+  "description": "Pilot functional near-infrared spectroscopy (fNIRS) recordings from five community-dwelling older adults performing the Luria Neuropsychological Diagnosis for Adults 2 (Luria DNA-2) battery. The data were acquired with a NIRx NIRScout continuous-wave system (78 channels, 760 and 850 nm). They are converted to BIDS-NIRS, with channel quality annotations and a signal quality report. The dataset supports an fNIRS protocol on the neural correlates of the Luria battery in real-world neuropsychological assessment.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout using 16 sources and 16 detectors. This gives 39 source-detector pairs, or 78 channels at 760 and 850 nm, sampled at 3.90625 Hz. Each of the 5 participants had one recording during the Luria DNA-2 task. Channels were marked bad when they showed near-zero light and no heartbeat across at least half of the recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,7 +46,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Luria neuropsychological battery"
+      "term": "Luria Neuropsychological Battery"
     },
     {
       "term": "older adults"
@@ -109,5 +109,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4361a42c7c3029d0594902d406e259c5a85b79911f408ae7b2606ba248e61704"
+  "source_hash": "79d0f6193c8c6ebe5abc9c2993cf849cc3e768a5597292bd12f93ffdaa22dd79"
 }
