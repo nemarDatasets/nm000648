@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000648-blue)](https://doi.org/10.82901/nemar.nm000648)
+
 # An fNIRS Study using the Luria Neuropsychological Battery for Older Adults: Pilot fNIRS Data, Analysis Plan, and Preliminary Code
 
 fNIRS recordings from a pilot study with 5 community-dwelling older adults during the Luria Neuropsychological Diagnosis for Adults 2 (Luria DNA-2) battery. BIDS-NIRS conversion of the authors' SNIRF files.
